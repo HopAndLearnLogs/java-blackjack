@@ -15,4 +15,8 @@ public class Card {
     public boolean isAce() {
         return this.rank == Rank.ACE;
     }
+
+    public int score(){
+        return this.rank.getScore();
+    }
 }

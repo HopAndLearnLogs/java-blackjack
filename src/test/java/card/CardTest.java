@@ -4,6 +4,7 @@ import card.enums.Rank;
 import card.enums.Suit;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 import org.junit.jupiter.params.provider.EnumSource;
 
 import static org.assertj.core.api.Assertions.assertThat;
@@ -29,12 +30,14 @@ public class CardTest {
         assertThat(score).isEqualTo(10);
     }
 
-    @Test
-    void 숫자_카드는_숫자_그대로_점수가_처리된다() {
-        Card card = new Card(Rank.EIGHT, Suit.SPADE);
+    @ParameterizedTest
+    @CsvSource({
+            "TWO, 2", "THREE, 3", "FOUR, 4", "FIVE, 5", "SIX, 6",
+            "SEVEN, 7", "EIGHT, 8", "NINE, 9", "TEN, 10"
+    })
+    void 숫자_카드는_숫자_그대로_점수가_처리된다(Rank rank, int expectedScore) {
+        Card card = new Card(rank, Suit.SPADE);
 
-        int score = card.score();
-
-        assertThat(score).isEqualTo(8);
+        assertThat(card.score()).isEqualTo(expectedScore);
     }
 }
