@@ -3,6 +3,8 @@ package deck;
 import card.Card;
 import org.junit.jupiter.api.Test;
 
+import java.util.List;
+
 import static org.assertj.core.api.Assertions.assertThat;
 
 public class DeckTest {
@@ -10,21 +12,23 @@ public class DeckTest {
     @Test
     void 카드를_뽑으면_첫_번째_카드를_반환한다(){
         Deck deck = new Deck();
-        Card firstCard = deck.fristCard();
+        Card firstCard = deck.firstCard();
+
         Card card = deck.draw();
 
-        assertThat(card).isNotEqualTo(firstCard);
+        assertThat(card).isEqualTo(firstCard);
     }
 
     @Test
     void 카드를_섞으면_카드의_구성은_같고_순서는_달라진다(){
         Deck deck = new Deck();
-        Deck beforeShuffle = deck;
+        List<Card> beforeShuffle = deck.cards();
 
         deck.shuffle();
+        List<Card> afterShuffle = deck.cards();
 
-        assertThat(deck).containsExactlyInAnyOrderElementsOf(beforeShuffle);
-        assertThat(deck).isNotEqualTo(beforeShuffle);
+        assertThat(afterShuffle).containsExactlyInAnyOrderElementsOf(beforeShuffle);
+        assertThat(afterShuffle).isNotEqualTo(beforeShuffle);
     }
 
     @Test
