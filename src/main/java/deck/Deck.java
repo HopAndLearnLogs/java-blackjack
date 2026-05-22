@@ -34,8 +34,8 @@ public class Deck {
     public Card draw(){
         if(cards.isEmpty()){
             createdDeck();
+            this.shuffle();
         }
-        this.shuffle();
         return cards.removeFirst();
     }
 
