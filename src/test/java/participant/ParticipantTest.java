@@ -9,27 +9,27 @@ import static org.assertj.core.api.Assertions.assertThat;
 public class ParticipantTest {
 
     @Test
-    void 딜러는_현재_들고있는_카드의_합계가_16이하이면_shouldHit가_true이다(){
+    void 딜러는_현재_들고있는_카드의_합계가_16이하이면_canReceiveCard가_true이다(){
         Participant dealer = new Dealer();
         Card card = new Card(Rank.TWO, Suit.CLUB);
         Card card2 = new Card(Rank.QUEEN, Suit.CLUB);
         dealer.receive(card);
         dealer.receive(card2);
 
-        boolean hit = dealer.shouldHit();
+        boolean hit = dealer.canReceiveCard();
 
         assertThat(hit).isTrue();
     }
 
     @Test
-    void 플레이어는_현재_들고있는_카드의_합계가_21미만이면_shouldHit가_true이다(){
+    void 플레이어는_현재_들고있는_카드의_합계가_21미만이면_canReceiveCard가_true이다(){
         Participant player = new Player();
         Card card = new Card(Rank.TWO, Suit.CLUB);
         Card card2 = new Card(Rank.QUEEN, Suit.CLUB);
         player.receive(card);
         player.receive(card2);
 
-        boolean hit = player.shouldHit();
+        boolean hit = player.canReceiveCard();
 
         assertThat(hit).isTrue();
     }
