@@ -1,7 +1,7 @@
-package participant;
+package domain.participant;
 
-import card.Card;
-import hand.Hand;
+import domain.card.Card;
+import domain.hand.Hand;
 
 public abstract class Participant {
     private final Hand hand = new Hand();

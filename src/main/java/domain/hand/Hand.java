@@ -1,6 +1,6 @@
-package hand;
+package domain.hand;
 
-import card.Card;
+import domain.card.Card;
 
 import java.util.ArrayList;
 import java.util.List;

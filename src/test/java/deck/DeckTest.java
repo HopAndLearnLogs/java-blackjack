@@ -1,6 +1,7 @@
 package deck;
 
-import card.Card;
+import domain.card.Card;
+import domain.deck.Deck;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;

@@ -1,8 +1,9 @@
 package hand;
 
-import card.Card;
-import card.enums.Rank;
-import card.enums.Suit;
+import domain.card.Card;
+import domain.card.enums.Rank;
+import domain.card.enums.Suit;
+import domain.hand.Hand;
 import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;

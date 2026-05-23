@@ -1,8 +1,8 @@
-package deck;
+package domain.deck;
 
-import card.Card;
-import card.enums.Rank;
-import card.enums.Suit;
+import domain.card.Card;
+import domain.card.enums.Rank;
+import domain.card.enums.Suit;
 
 import java.util.ArrayList;
 import java.util.Collections;

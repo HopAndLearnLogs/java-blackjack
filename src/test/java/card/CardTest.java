@@ -1,7 +1,8 @@
 package card;
 
-import card.enums.Rank;
-import card.enums.Suit;
+import domain.card.Card;
+import domain.card.enums.Rank;
+import domain.card.enums.Suit;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;

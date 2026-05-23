@@ -1,7 +1,7 @@
-package card;
+package domain.card;
 
-import card.enums.Rank;
-import card.enums.Suit;
+import domain.card.enums.Rank;
+import domain.card.enums.Suit;
 
 public class Card {
     private Rank rank;

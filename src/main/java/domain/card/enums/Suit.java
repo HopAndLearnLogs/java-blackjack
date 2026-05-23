@@ -1,4 +1,4 @@
-package card.enums;
+package domain.card.enums;
 
 public enum Suit {
     CLUB,
