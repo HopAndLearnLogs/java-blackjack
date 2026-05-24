@@ -10,7 +10,7 @@ import domain.result.ResultJudge;
 public class ResultView {
     public void printInitialDeal(List<Participant> participants){
         String playerNames = name(participants);
-        System.out.println("딜러와" + playerNames + "에게 2장을 나누었습니다.");
+        System.out.println("딜러와 " + playerNames + "에게 2장을 나누었습니다.");
     }
 
     public void printAllHands(List<Participant> participants){
@@ -31,8 +31,12 @@ public class ResultView {
         System.out.println(dealer.getName() + "카드: " + dealer.dealerHandDisplay());
     }
 
+    public void printIsBust(){
+        System.out.println("해당 플레이어는 Bust로 더이상 카드를 뽑을 수 없습니다.");
+    }
+
     public void printDealerDraw(){
-        System.out.println("딜러는 16이하라 한장의 카드를 더 받았습니다.");
+        System.out.println("딜러는 16이하라 한장의 카드를 더 받았습니다. \n");
     }
 
     public void printScores(List<Participant> participants){
@@ -43,7 +47,7 @@ public class ResultView {
     }
 
     public void printGameResult(List<Participant> participants, ResultJudge judge){
-        System.out.println("## 최종 승패");
+        System.out.println("\n## 최종 승패");
         Participant dealer = participants.getFirst();
         List<Participant> players = participants.subList(1, participants.size());
 

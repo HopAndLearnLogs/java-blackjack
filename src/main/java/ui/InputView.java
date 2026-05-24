@@ -8,7 +8,7 @@ public class InputView {
     Scanner scanner = new Scanner(System.in);
 
     public List<String> inputPlayers(){
-        System.out.print("게임에 참여할 사람의 이름을 입력하세요.(쉼표 기준으로 분리)");
+        System.out.println("게임에 참여할 사람의 이름을 입력하세요.(쉼표 기준으로 분리)");
         String input = scanner.nextLine();
         return Arrays.stream(input.split(",")).map(String::trim).toList();
     }
@@ -16,7 +16,7 @@ public class InputView {
     public boolean askHit(String playerName){
         String input;
         do {
-            System.out.print(playerName + "는 한장의 카드를 더 받겠습니까?(예는 y, 아니오는 n)");
+            System.out.println(playerName + "는 한장의 카드를 더 받겠습니까?(예는 y, 아니오는 n)");
             input = scanner.nextLine();
         }while(!isValidHitResponse(input));
         return input.trim().equals("y");

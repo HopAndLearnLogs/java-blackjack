@@ -13,6 +13,7 @@ public class Deck {
 
     public Deck() {
         createdDeck();
+        shuffle();
     }
 
     private void createdDeck(){

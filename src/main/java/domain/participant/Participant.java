@@ -11,6 +11,9 @@ public abstract class Participant {
         this.name = name;
     }
 
+    /***
+     * 참가자 역할(딜러, 플레이어)에 맞추어 Bust가 아닌 즉, 카드를 더 받을 수 있는지 확인.
+     */
     public abstract boolean canReceiveCard();
 
     public void receive(Card card){
