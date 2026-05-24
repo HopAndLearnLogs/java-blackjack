@@ -19,4 +19,8 @@ public class Card {
     public int score(){
         return this.rank.getScore();
     }
+
+    public String displayName(){
+        return rank.getName() + suit.getName();
+    }
 }

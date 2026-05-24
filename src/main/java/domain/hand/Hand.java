@@ -4,6 +4,7 @@ import domain.card.Card;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.stream.Collectors;
 
 public class Hand {
     private final List<Card> cards = new ArrayList<>();
@@ -21,6 +22,16 @@ public class Hand {
 
     public boolean isBust() {
         return score() > 21;
+    }
+
+    public String displayCards(){
+        return cards.stream()
+                .map(Card::displayName)
+                .collect(Collectors.joining(", "));
+    }
+
+    public String displayFirstCard(){
+        return cards.getFirst().displayName();
     }
 
     private int basicScore() {

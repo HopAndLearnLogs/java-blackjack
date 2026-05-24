@@ -13,7 +13,7 @@ public class ParticipantTest {
 
     @Test
     void 딜러는_현재_들고있는_카드의_합계가_16이하이면_canReceiveCard가_true이다(){
-        Participant dealer = new Dealer();
+        Participant dealer = new Dealer("딜러");
         Card card = new Card(Rank.TWO, Suit.CLUB);
         Card card2 = new Card(Rank.QUEEN, Suit.CLUB);
         dealer.receive(card);
@@ -26,7 +26,7 @@ public class ParticipantTest {
 
     @Test
     void 플레이어는_현재_들고있는_카드의_합계가_21미만이면_canReceiveCard가_true이다(){
-        Participant player = new Player();
+        Participant player = new Player("player1");
         Card card = new Card(Rank.TWO, Suit.CLUB);
         Card card2 = new Card(Rank.QUEEN, Suit.CLUB);
         player.receive(card);
